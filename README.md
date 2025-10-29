@@ -57,13 +57,12 @@ Copy code
 
 | Layer | Technology |
 |-------|-------------|
-| **Frontend** | React.js, Tailwind CSS |
+| **Frontend** | React.js, Bootstrap |
 | **Backend** | Java, Spring Boot, REST API |
 | **AI Engine** | OpenAI GPT Model |
 | **Database** | MySQL / PostgreSQL |
 | **Version Control** | Git & GitHub |
-| **Deployment** | AWS EC2 / Vercel / Render |
-| **Build Tools** | Maven, Node.js |
+| **Build Tools** | Maven, |
 
 ---
 
